@@ -1,0 +1,14 @@
+.center-bottom {
+  width: 100%;
+  overflow: hidden; /* Ngăn tràn ngang */
+  display: flex;
+  justify-content: center;
+}
+
+.center-bottom video {
+  width: 100%;
+  max-width: 100%; /* Không vượt quá màn hình */
+  height: auto;
+  object-fit: cover; /* Giữ tỷ lệ */
+  display: block;
+}

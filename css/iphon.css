@@ -1,0 +1,192 @@
+/* ======================================
+   MOBILE / TABLET PRO FIX
+   KHÔNG ĐỤNG CODE CŨ – CHỈ NÂNG CẤP
+   ====================================== */
+
+/* MOBILE FIRST */
+@media (max-width: 768px) {
+  /* 1. CHỐNG TRÀN & CĂN BẢN */
+  html,
+  body {
+    width: 100%;
+    overflow-x: hidden;
+  }
+
+  section {
+    padding-left: 16px !important;
+    padding-right: 16px !important;
+  }
+
+  /* 2. MENU – GỌN, KHÔNG NGỘP */
+  .menu {
+    padding: 12px 0;
+  }
+
+  .menu ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .menu li a {
+    padding: 8px 14px;
+    font-size: 13px;
+    letter-spacing: 0.5px;
+    border-radius: 4px;
+  }
+
+  /* 3. BANNER – KHÔNG BỊ ÉP */
+  .banner {
+    height: auto;
+  }
+
+  .banner img {
+    aspect-ratio: 4 / 5; /* nhìn giống web cưới hiện đại */
+    object-fit: cover;
+  }
+
+  /* 4. INTRO – ĐÚNG CHUẨN UX MOBILE */
+  .intro {
+    padding: 40px 0;
+    margin-top: 20px;
+  }
+
+  .intro-content {
+    margin-left: 0 !important;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+  }
+
+  .intro-left {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .welcome {
+    font-size: 14px;
+  }
+
+  .intro-text h1 {
+    font-size: 22px;
+    line-height: 1.4;
+    letter-spacing: 1px;
+  }
+
+  .intro-text .desc {
+    font-size: 14px;
+    line-height: 1.7;
+    text-align: left;
+  }
+
+  /* 5. RATING – KHÔNG BỊ DÀI */
+  .rating {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .rating .score {
+    font-size: 36px;
+    padding-right: 0;
+  }
+
+  .rating .score::after {
+    display: none;
+  }
+
+  /* 6. ẢNH PHẢI – FULL WIDTH */
+  .intro-right img {
+    width: 100% !important;
+    border-radius: 12px;
+  }
+
+  /* 7. SERVICE + VOUCHER – DẠNG CARD */
+  .service-list,
+  .voucher-list {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .service-item,
+  .voucher-item img {
+    width: 100% !important;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+
+  /* 8. FEEDBACK – DẠNG THẺ (CARD) */
+  .feedback-banner {
+    height: auto;
+  }
+
+  .feedback-overlay {
+    position: static;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 14px;
+    max-width: 100%;
+    text-align: left;
+  }
+
+  .feedback-overlay h2 {
+    font-size: 20px;
+  }
+
+  .feedback-overlay p {
+    font-size: 14px;
+  }
+
+  /* 9. CONTACT FORM – MOBILE CHUẨN */
+  .contact-now {
+    padding: 40px 16px;
+  }
+
+  .form-row {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .form-group input,
+  .form-group textarea {
+    font-size: 14px;
+  }
+
+  .btn-send {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  /* 10. FOOTER – GỌN & CÂN */
+  .footer {
+    padding: 30px 20px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}
+
+/* ======================================
+   TABLET FIX – KHÔNG BỊ RỖNG
+   ====================================== */
+@media (min-width: 769px) and (max-width: 1024px) {
+  .intro-content {
+    margin-left: 40px;
+    gap: 30px;
+  }
+
+  .intro-right img {
+    width: 380px;
+  }
+
+  .service-item {
+    width: 320px;
+  }
+}
